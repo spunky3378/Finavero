@@ -1,11 +1,11 @@
 {
   "schema": "finavero-tax-defaults",
-  "updatedAt": "2026-05-26",
+  "updatedAt": "2026-08-12",
   "_hinweis": "Offizielle Steuerparameter je Jahr. Die App zieht diese Datei beim Start und uebernimmt neue/geaenderte Jahre automatisch (nur fuer Zeilen, die der Nutzer nicht selbst angepasst hat). Zum Aktualisieren: Werte anpassen UND die jeweilige 'version' hochzaehlen. Werte vom Owner gegen BMF/Rechengroessen pruefen.",
   "years": {
     "2024": {
       "year": 2024,
-      "gfb": 11604,
+      "gfb": 11784,
       "kvRate": 0.163,
       "pvRate": 0.04,
       "rvRate": 0.186,
@@ -19,8 +19,8 @@
       "zone3Limit": 277825,
       "spitzenRate": 0.42,
       "reichenRate": 0.45,
-      "version": "2024.0",
-      "source": "BMF: Rechengroessen 2024 / Grundfreibetrag 2024"
+      "version": "2024.1",
+      "source": "BMF/BGBl. I 2024 Nr. 386: Gesetz zur steuerlichen Freistellung des Existenzminimums 2024 (rueckwirkende GFB-Erhoehung auf 11.784 Euro) + Rechengroessen 2024"
     },
     "2025": {
       "year": 2025,
