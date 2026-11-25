@@ -1,0 +1,885 @@
+{
+  "schema": "finavero-rechtsparameter",
+  "schemaVersion": 1,
+  "stand": "2026-11-21",
+  "altformat": {
+    "taxDefaults": {
+      "hinweis": "Offizielle Steuerparameter je Jahr. Die App zieht diese Datei beim Start und uebernimmt neue/geaenderte Jahre automatisch (nur fuer Zeilen, die der Nutzer nicht selbst angepasst hat). Zum Aktualisieren: Werte anpassen UND die jeweilige 'version' hochzaehlen. Werte vom Owner gegen BMF/Rechengroessen pruefen.",
+      "jahre": {
+        "2024": {
+          "version": "2024.1",
+          "source": "BMF/BGBl. I 2024 Nr. 386: Gesetz zur steuerlichen Freistellung des Existenzminimums 2024 (rueckwirkende GFB-Erhoehung auf 11.784 Euro) + Rechengroessen 2024"
+        },
+        "2025": {
+          "version": "2025.0",
+          "source": "BMF: Rechengroessen 2025 / Grundfreibetrag 2025"
+        },
+        "2026": {
+          "version": "2026.0",
+          "source": "BMF: Rechengroessen 2026 / Grundfreibetrag 2026 (bitte pruefen)"
+        }
+      }
+    }
+  },
+  "parameter": {
+    "est.grundfreibetrag": {
+      "einheit": "EUR",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 11784,
+          "status": "amtlich",
+          "quelle": "§ 32a Abs. 1 EStG; BGBl. 2024 I Nr. 386 (Gesetz zur steuerlichen Freistellung des Existenzminimums 2024, rückwirkende Erhöhung von 11.604 € auf 11.784 €)",
+          "url": "https://www.gesetze-im-internet.de/estg/__32a.html",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 12096,
+          "status": "amtlich",
+          "quelle": "§ 32a Abs. 1 EStG; BMF: Rechengrößen/Grundfreibetrag 2025 (BMF/LStH 2025)",
+          "url": "https://www.gesetze-im-internet.de/estg/__32a.html",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 12348,
+          "status": "amtlich",
+          "quelle": "§ 32a Abs. 1 EStG i. d. F. Steuerfortentwicklungsgesetz; BMF: Rechengrößen/Grundfreibetrag 2026",
+          "url": "https://www.gesetze-im-internet.de/estg/__32a.html",
+          "geprueft": "2026-08-12"
+        }
+      ]
+    },
+    "est.tarif": {
+      "einheit": "tarif",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": {
+            "zonen": [
+              {
+                "art": "null",
+                "bis": 11784
+              },
+              {
+                "art": "progressiv",
+                "bis": 17005,
+                "grenzsatzVon": 0.14,
+                "grenzsatzBis": 0.2397
+              },
+              {
+                "art": "progressiv",
+                "bis": 66760,
+                "grenzsatzVon": 0.2397,
+                "grenzsatzBis": 0.42
+              },
+              {
+                "art": "linear",
+                "bis": 277825,
+                "satz": 0.42
+              },
+              {
+                "art": "linear",
+                "satz": 0.45
+              }
+            ]
+          },
+          "status": "amtlich",
+          "quelle": "§ 32a Abs. 1 EStG 2024; Zonengrenzen als zvE einschließlich Grundfreibetrag, a1/a2/b2 werden aus den Grenzsteuersätzen abgeleitet (Zone 2 14 % bis 23,97 %, Zone 3 23,97 % bis 42 %, Spitzensatz 42 %, Reichensteuer 45 %); Zonen 17.005/66.760/277.825 €",
+          "url": "https://www.gesetze-im-internet.de/estg/__32a.html",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": {
+            "zonen": [
+              {
+                "art": "null",
+                "bis": 12096
+              },
+              {
+                "art": "progressiv",
+                "bis": 17443,
+                "grenzsatzVon": 0.14,
+                "grenzsatzBis": 0.2397
+              },
+              {
+                "art": "progressiv",
+                "bis": 68480,
+                "grenzsatzVon": 0.2397,
+                "grenzsatzBis": 0.42
+              },
+              {
+                "art": "linear",
+                "bis": 277825,
+                "satz": 0.42
+              },
+              {
+                "art": "linear",
+                "satz": 0.45
+              }
+            ]
+          },
+          "status": "amtlich",
+          "quelle": "§ 32a Abs. 1 EStG 2025; Zonengrenzen als zvE einschließlich Grundfreibetrag, a1/a2/b2 werden aus den Grenzsteuersätzen abgeleitet (Zone 2 14 % bis 23,97 %, Zone 3 23,97 % bis 42 %, Spitzensatz 42 %, Reichensteuer 45 %); Zonen 17.443/68.480/277.825 €",
+          "url": "https://www.gesetze-im-internet.de/estg/__32a.html",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": {
+            "zonen": [
+              {
+                "art": "null",
+                "bis": 12348
+              },
+              {
+                "art": "progressiv",
+                "bis": 17799,
+                "grenzsatzVon": 0.14,
+                "grenzsatzBis": 0.2397
+              },
+              {
+                "art": "progressiv",
+                "bis": 69878,
+                "grenzsatzVon": 0.2397,
+                "grenzsatzBis": 0.42
+              },
+              {
+                "art": "linear",
+                "bis": 277825,
+                "satz": 0.42
+              },
+              {
+                "art": "linear",
+                "satz": 0.45
+              }
+            ]
+          },
+          "status": "amtlich",
+          "quelle": "§ 32a Abs. 1 EStG 2026; Zonengrenzen als zvE einschließlich Grundfreibetrag, a1/a2/b2 werden aus den Grenzsteuersätzen abgeleitet (Zone 2 14 % bis 23,97 %, Zone 3 23,97 % bis 42 %, Spitzensatz 42 %, Reichensteuer 45 %); Zonen 17.799/69.878/277.825 €",
+          "url": "https://www.gesetze-im-internet.de/estg/__32a.html",
+          "geprueft": "2026-08-12"
+        }
+      ]
+    },
+    "est.arbeitnehmer_pauschbetrag": {
+      "einheit": "EUR",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 1230,
+          "status": "amtlich",
+          "quelle": "§ 9a Satz 1 Nr. 1 Buchst. a EStG (seit 01.01.2023 1.230 € je Jahr, Inflationsausgleichsgesetz; für 2024 bis 2026 laut Code amtlich verifiziert)",
+          "url": "https://www.gesetze-im-internet.de/estg/__9a.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "est.kv_kuerzung_krankengeld": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.04,
+          "status": "amtlich",
+          "quelle": "§ 10 Abs. 1 Nr. 3 Buchst. a Satz 4 EStG: Kürzung des KV-Anteils im Sonderausgabenabzug um 4 % bei Anspruch auf Krankengeld (A4.3) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/estg/__10.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "soli.satz": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.055,
+          "status": "amtlich",
+          "quelle": "§ 4 SolZG 1995: Zuschlagssatz 5,5 % Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/solzg_1995/__4.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "soli.milderungssatz": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.119,
+          "status": "amtlich",
+          "quelle": "§ 4 Satz 2 SolZG 1995 (Milderungszone): 11,9 % des die Freigrenze übersteigenden Betrags Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/solzg_1995/__4.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "soli.freigrenze_einzel": {
+      "einheit": "EUR",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 18130,
+          "status": "amtlich",
+          "quelle": "SolZG 1995 § 3 Abs. 3 (Freigrenze); Werte gegen die Kanzlei-Prüfung Teil 2 Abschnitt 3 „F3“ bestätigt",
+          "url": "https://www.gesetze-im-internet.de/solzg_1995/__3.html",
+          "geprueft": "2026-09-01"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 19950,
+          "status": "amtlich",
+          "quelle": "SolZG 1995 § 3 Abs. 3 (Freigrenze); Werte gegen die Kanzlei-Prüfung Teil 2 Abschnitt 3 „F3“ bestätigt",
+          "url": "https://www.gesetze-im-internet.de/solzg_1995/__3.html",
+          "geprueft": "2026-09-01"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 20350,
+          "status": "amtlich",
+          "quelle": "SolZG 1995 § 3 Abs. 3 (Freigrenze); Werte gegen die Kanzlei-Prüfung Teil 2 Abschnitt 3 „F3“ bestätigt",
+          "url": "https://www.gesetze-im-internet.de/solzg_1995/__3.html",
+          "geprueft": "2026-09-01"
+        }
+      ]
+    },
+    "soli.freigrenze_zusammen": {
+      "einheit": "EUR",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 36260,
+          "status": "amtlich",
+          "quelle": "SolZG 1995 § 3 Abs. 3 (Freigrenze); Werte gegen die Kanzlei-Prüfung Teil 2 Abschnitt 3 „F3“ bestätigt",
+          "url": "https://www.gesetze-im-internet.de/solzg_1995/__3.html",
+          "geprueft": "2026-09-01"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 39900,
+          "status": "amtlich",
+          "quelle": "SolZG 1995 § 3 Abs. 3 (Freigrenze); Werte gegen die Kanzlei-Prüfung Teil 2 Abschnitt 3 „F3“ bestätigt",
+          "url": "https://www.gesetze-im-internet.de/solzg_1995/__3.html",
+          "geprueft": "2026-09-01"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 40700,
+          "status": "amtlich",
+          "quelle": "SolZG 1995 § 3 Abs. 3 (Freigrenze); Werte gegen die Kanzlei-Prüfung Teil 2 Abschnitt 3 „F3“ bestätigt",
+          "url": "https://www.gesetze-im-internet.de/solzg_1995/__3.html",
+          "geprueft": "2026-09-01"
+        }
+      ]
+    },
+    "kapst.satz": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.25,
+          "status": "amtlich",
+          "quelle": "§ 32d Abs. 1 EStG: Abgeltungsteuer 25 % Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/estg/__32d.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "kapst.sparerpauschbetrag": {
+      "einheit": "EUR",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 1000,
+          "status": "amtlich",
+          "quelle": "§ 20 Abs. 9 EStG: Sparer-Pauschbetrag 1.000 € (Einzelveranlagung) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/estg/__20.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "invest.basiszins": {
+      "einheit": "prozent",
+      "werte": [
+        {
+          "ab": "2023-01-01",
+          "wert": 2.55,
+          "status": "amtlich",
+          "quelle": "§ 18 Abs. 4 InvStG: Basiszins zum 2. Januar 2023 (BMF)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2024-01-01",
+          "wert": 2.29,
+          "status": "amtlich",
+          "quelle": "§ 18 Abs. 4 InvStG: Basiszins zum 2. Januar 2024 (BMF)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 2.53,
+          "status": "amtlich",
+          "quelle": "§ 18 Abs. 4 InvStG: Basiszins zum 2. Januar 2025 (BMF)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 3.2,
+          "status": "amtlich",
+          "quelle": "BMF-Schreiben vom 13.01.2026 „Basiszins zur Berechnung der Vorabpauschale gemäß § 18 Absatz 4 InvStG; Basiszins zum 2. Januar 2026“",
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__18.html",
+          "geprueft": "2026-08-12"
+        }
+      ]
+    },
+    "invest.basisertrag_faktor": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.7,
+          "status": "amtlich",
+          "quelle": "§ 18 Abs. 1 InvStG: Basisertrag = Anteilswert zum Jahresbeginn × 70 % × Basiszins Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__18.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "invest.teilfreistellung_aktienfonds": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.3,
+          "status": "amtlich",
+          "quelle": "§ 20 InvStG: Teilfreistellung Aktienfonds 30 % (Aktienquote ab 51 %) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__20.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "invest.teilfreistellung_mischfonds": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.15,
+          "status": "amtlich",
+          "quelle": "§ 20 InvStG: Teilfreistellung Mischfonds 15 % (Aktienquote ab 25 %) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__20.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "invest.teilfreistellung_immobilienfonds": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.6,
+          "status": "amtlich",
+          "quelle": "§ 20 InvStG: Teilfreistellung Immobilienfonds 60 % (überwiegend inländisch) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__20.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "invest.teilfreistellung_sonstige": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0,
+          "status": "amtlich",
+          "quelle": "§ 20 InvStG: Teilfreistellung sonstige (Einzelaktien, Anleihen, Zinsen, ETC): keine Teilfreistellung Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__20.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "sv.kv_basis_satz": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.146,
+          "status": "amtlich",
+          "quelle": "§ 241 SGB V: allgemeiner Beitragssatz der Krankenversicherung 14,6 % Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/sgb_5/__241.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "sv.kv_ermaessigt_abschlag": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.006,
+          "status": "amtlich",
+          "quelle": "§ 243 SGB V: ermäßigter Beitragssatz 14,0 % (ohne Anspruch auf Krankengeld), also 0,6 Punkte unter dem allgemeinen Satz Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/sgb_5/__243.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "sv.kv_zusatz_durchschnitt": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.017,
+          "status": "amtlich",
+          "quelle": "Durchschnittlicher Zusatzbeitrag 2024 (BMG, Bundesanzeiger) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 0.025,
+          "status": "amtlich",
+          "quelle": "Durchschnittlicher Zusatzbeitrag 2025 (BMG, Bundesanzeiger) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 0.029,
+          "status": "amtlich",
+          "quelle": "Durchschnittlicher Zusatzbeitrag 2026 (BMG, Bundesanzeiger) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        }
+      ]
+    },
+    "sv.pv_satz_kinderlos": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.04,
+          "status": "amtlich",
+          "quelle": "Pflegeversicherung 2024 einschließlich Kinderlosenzuschlag, § 55 SGB XI (3,4 % + 0,6 %) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 0.042,
+          "status": "amtlich",
+          "quelle": "Pflegeversicherung ab 2025 einschließlich Kinderlosenzuschlag, § 55 SGB XI (3,6 % + 0,6 %) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 0.042,
+          "status": "amtlich",
+          "quelle": "Pflegeversicherung 2026 einschließlich Kinderlosenzuschlag, § 55 SGB XI (3,6 % + 0,6 %) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2027-01-01",
+          "wert": 0.045,
+          "status": "entwurf",
+          "quelle": "PV-Satz 3,6 % + Kinderlosenzuschlag 0,9 = 4,5 %; Pflegeneuordnungsgesetz, Regierungsentwurf BT-Drs. 21/8869, Bundestag noch nicht beschlossen (Anhörung 25.11.2026)",
+          "geprueft": "2026-11-21"
+        }
+      ]
+    },
+    "sv.pv_kinderlosenzuschlag": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.006,
+          "status": "amtlich",
+          "quelle": "§ 55 Abs. 3 SGB XI: Kinderlosenzuschlag 0,6 Punkte, entfällt ab dem ersten Kind Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html",
+          "geprueft": "2026-11-14"
+        },
+        {
+          "ab": "2027-01-01",
+          "wert": 0.009,
+          "status": "entwurf",
+          "quelle": "Kinderlosenzuschlag 0,9 Punkte ab 2027; Pflegeneuordnungsgesetz, Regierungsentwurf BT-Drs. 21/8869, Bundestag noch nicht beschlossen (Anhörung 25.11.2026)",
+          "geprueft": "2026-11-21"
+        }
+      ]
+    },
+    "sv.pv_kinderabschlag": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.0025,
+          "status": "amtlich",
+          "quelle": "§ 55 Abs. 3 SGB XI: Abschlag 0,25 Punkte je Kind ab dem zweiten Kind (Kinder 2 bis 5, solange unter 25 Jahre) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "sv.pv_kinderabschlag_altersgrenze": {
+      "einheit": "jahre",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 25,
+          "status": "amtlich",
+          "quelle": "§ 55 Abs. 3 SGB XI: Abschlag nur für Kinder unter 25 Jahren (A4.2) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "sv.rv_satz": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.186,
+          "status": "amtlich",
+          "quelle": "§ 158 SGB VI: Beitragssatz der Rentenversicherung 18,6 % Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/sgb_6/__158.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "sv.bbg_kv_monat": {
+      "einheit": "EUR/Monat",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 5175,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Kranken- und Pflegeversicherung 2024, monatlich (Sozialversicherungsrechengrößen-Verordnung 2024) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 5512.5,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Kranken- und Pflegeversicherung 2025, monatlich (Sozialversicherungsrechengrößen-Verordnung 2025) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 5812.5,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Kranken- und Pflegeversicherung 2026, monatlich (Sozialversicherungsrechengrößen-Verordnung 2026) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2027-01-01",
+          "wert": 6375,
+          "status": "entwurf",
+          "quelle": "BBG Kranken- und Pflegeversicherung 2027, monatlich (inkl. Sonderanhebung 300 €); Sozialversicherungsrechengrößen-Verordnung 2027: Kabinett 07.10.2026, Bundesrat Zustimmung 20.11.2026 (TOP 48), Verkündung im BGBl. ausstehend",
+          "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-sozialversicherungsrechengroessen-2027.html",
+          "geprueft": "2026-11-21"
+        }
+      ]
+    },
+    "sv.bbg_pv_monat": {
+      "einheit": "EUR/Monat",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 5175,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Pflegeversicherung 2024, monatlich, bisher gleich der Grenze der Krankenversicherung (Sozialversicherungsrechengrößen-Verordnung 2024) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 5512.5,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Pflegeversicherung 2025, monatlich, bisher gleich der Grenze der Krankenversicherung (Sozialversicherungsrechengrößen-Verordnung 2025) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 5812.5,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Pflegeversicherung 2026, monatlich, bisher gleich der Grenze der Krankenversicherung (Sozialversicherungsrechengrößen-Verordnung 2026) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        }
+      ]
+    },
+    "sv.bbg_rv_monat": {
+      "einheit": "EUR/Monat",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 7550,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Rentenversicherung 2024, monatlich, bundeseinheitlich (Sozialversicherungsrechengrößen-Verordnung 2024) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 8050,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Rentenversicherung 2025, monatlich, bundeseinheitlich (Sozialversicherungsrechengrößen-Verordnung 2025) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 8450,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Rentenversicherung 2026, monatlich, bundeseinheitlich (Sozialversicherungsrechengrößen-Verordnung 2026) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2027-01-01",
+          "wert": 8850,
+          "status": "entwurf",
+          "quelle": "BBG Rentenversicherung 2027, monatlich; Sozialversicherungsrechengrößen-Verordnung 2027: Kabinett 07.10.2026, Bundesrat Zustimmung 20.11.2026 (TOP 48), Verkündung im BGBl. ausstehend",
+          "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-sozialversicherungsrechengroessen-2027.html",
+          "geprueft": "2026-11-21"
+        }
+      ]
+    },
+    "sv.mindestbemessung_kv_monat": {
+      "einheit": "EUR/Monat",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 1178.33,
+          "status": "amtlich",
+          "quelle": "Mindestbemessungsgrundlage GKV 2024, ein Drittel der Bezugsgröße (§ 240 Abs. 4 SGB V, § 18 SGB IV) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 1248.33,
+          "status": "amtlich",
+          "quelle": "Mindestbemessungsgrundlage GKV 2025, ein Drittel der Bezugsgröße (§ 240 Abs. 4 SGB V, § 18 SGB IV) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2026-01-01",
+          "wert": 1318.33,
+          "status": "amtlich",
+          "quelle": "Mindestbemessungsgrundlage GKV 2026, ein Drittel der Bezugsgröße 3.955 € (§ 240 Abs. 4 SGB V, § 18 SGB IV; Sozialversicherungsrechengrößen-Verordnung 2026) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
+          "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2027-01-01",
+          "wert": 1376.67,
+          "status": "entwurf",
+          "quelle": "Ein Drittel der Bezugsgröße 2027 von 4.130 € (§ 240 Abs. 4 SGB V); Sozialversicherungsrechengrößen-Verordnung 2027: Kabinett 07.10.2026, Bundesrat Zustimmung 20.11.2026 (TOP 48), Verkündung im BGBl. ausstehend",
+          "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-sozialversicherungsrechengroessen-2027.html",
+          "geprueft": "2026-11-21"
+        }
+      ]
+    },
+    "gewst.freibetrag": {
+      "einheit": "EUR",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 24500,
+          "status": "amtlich",
+          "quelle": "§ 11 Abs. 1 Satz 3 Nr. 1 GewStG: Freibetrag 24.500 € für natürliche Personen und Personengesellschaften Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/gewstg/__11.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "gewst.messzahl": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.035,
+          "status": "amtlich",
+          "quelle": "§ 11 Abs. 2 GewStG: Steuermesszahl 3,5 % Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/gewstg/__11.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "gewst.anrechnungsfaktor": {
+      "einheit": "faktor",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 4,
+          "status": "amtlich",
+          "quelle": "§ 35 Abs. 1 EStG: Anrechnung des 4,0-fachen Gewerbesteuer-Messbetrags auf die Einkommensteuer Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/estg/__35.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "gewst.standard_hebesatz": {
+      "einheit": "prozent",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 400,
+          "status": "amtlich",
+          "quelle": "Vorgabewert der App für den kommunalen Hebesatz (kein Gesetzeswert; bis 400 % wird die Gewerbesteuer über § 35 EStG vollständig angerechnet) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "ust.regelsatz": {
+      "einheit": "prozent",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 19,
+          "status": "amtlich",
+          "quelle": "§ 12 Abs. 1 UStG: Regelsteuersatz 19 % Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__12.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "ust.ermaessigt": {
+      "einheit": "prozent",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 7,
+          "status": "amtlich",
+          "quelle": "§ 12 Abs. 2 UStG: ermäßigter Steuersatz 7 % Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__12.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "ust.kleinunternehmer_vorjahr": {
+      "einheit": "EUR",
+      "werte": [
+        {
+          "ab": "2020-01-01",
+          "wert": 22000,
+          "status": "amtlich",
+          "quelle": "§ 19 Abs. 1 UStG a. F. (bis 31.12.2024): Vorjahresumsatz höchstens 22.000 €. Grenzwerte bis 2024 durch IHK-Veröffentlichungen bestätigt, Fundstelle BGBl. noch nachtragen.",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html",
+          "geprueft": "2026-11-15"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 25000,
+          "status": "amtlich",
+          "quelle": "§ 19 Abs. 1 UStG i. d. F. JStG 2024 (ab 01.01.2025): Vorjahresumsatz höchstens 25.000 €. Grenzwerte bis 2024 durch IHK-Veröffentlichungen bestätigt, Fundstelle BGBl. noch nachtragen.",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html",
+          "geprueft": "2026-11-15"
+        }
+      ]
+    },
+    "ust.kleinunternehmer_laufend": {
+      "einheit": "EUR",
+      "werte": [
+        {
+          "ab": "2020-01-01",
+          "wert": 50000,
+          "status": "amtlich",
+          "quelle": "§ 19 Abs. 1 UStG a. F. (bis 31.12.2024): Umsatz im laufenden Jahr höchstens 50.000 € (Prognose). Grenzwerte bis 2024 durch IHK-Veröffentlichungen bestätigt, Fundstelle BGBl. noch nachtragen.",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html",
+          "geprueft": "2026-11-15"
+        },
+        {
+          "ab": "2025-01-01",
+          "wert": 100000,
+          "status": "amtlich",
+          "quelle": "§ 19 Abs. 1 UStG i. d. F. JStG 2024 (ab 01.01.2025): Umsatz im laufenden Jahr höchstens 100.000 €. Grenzwerte bis 2024 durch IHK-Veröffentlichungen bestätigt, Fundstelle BGBl. noch nachtragen.",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html",
+          "geprueft": "2026-11-15"
+        }
+      ]
+    },
+    "ust.ist_versteuerung_grenze": {
+      "einheit": "EUR",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 800000,
+          "status": "amtlich",
+          "quelle": "§ 20 Satz 1 Nr. 1 UStG: Ist-Versteuerung auf Antrag bei Vorjahresumsatz bis 800.000 € (Hilfetext der App) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__20.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "pv.grenze_je_anlage_kwp": {
+      "einheit": "kWp",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 30,
+          "status": "amtlich",
+          "quelle": "§ 3 Nr. 72 EStG: Einkommensteuerbefreiung für Anlagen bis 30 kWp (je Einheit, seit 2025 einheitlich) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/estg/__3.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "pv.grenze_je_einheit_mfh_kwp": {
+      "einheit": "kWp",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 15,
+          "status": "amtlich",
+          "quelle": "§ 3 Nr. 72 EStG: Anlagen auf Mehrfamilienhäusern, 15 kWp je Wohn- oder Gewerbeeinheit, nur für bis 31.12.2024 angeschaffte, in Betrieb genommene oder erweiterte Anlagen (Hilfetext der App) Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/estg/__3.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "pv.gesamtgrenze_kwp": {
+      "einheit": "kWp",
+      "werte": [
+        {
+          "ab": "2022-01-01",
+          "wert": 100,
+          "status": "amtlich",
+          "quelle": "§ 3 Nr. 72 Satz 1 Buchst. b EStG: Gesamtgrenze 100 kWp je Steuerpflichtigem bzw. Mitunternehmerschaft, gilt laut Steuerberater-Auflage 2 (docs/steuerberater/abschlussbericht-v3-1.md, Abschnitt 3) bereits ab VZ 2022 (JStG 2022). Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "url": "https://www.gesetze-im-internet.de/estg/__3.html",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "kist.satz_bw_by": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.08,
+          "status": "amtlich",
+          "quelle": "Kirchensteuergesetze der Länder: 8 % in Baden-Württemberg und Bayern Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "kist.satz_uebrige": {
+      "einheit": "anteil",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 0.09,
+          "status": "amtlich",
+          "quelle": "Kirchensteuergesetze der Länder: 9 % in den übrigen Bundesländern Aus dem Code übernommen (R2), nicht neu recherchiert.",
+          "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "energie.strompreispauschale": {
+      "einheit": "EUR/kWh",
+      "werte": [
+        {
+          "ab": "2026-01-01",
+          "wert": 0.34,
+          "status": "amtlich",
+          "quelle": "BMF-Schreiben vom 11.11.2025 (Dienstwagen, Ladestrom-Erstattung) nach unserem Verständnis, Prüfpunkt S3 im Energie-Konzept offen; 2027 bewusst nicht eingetragen",
+          "geprueft": "2026-11-07"
+        }
+      ]
+    }
+  }
+}

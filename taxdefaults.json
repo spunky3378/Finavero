@@ -1,12 +1,14 @@
 {
   "schema": "finavero-tax-defaults",
-  "updatedAt": "2026-08-12",
+  "updatedAt": "2026-11-21",
   "_hinweis": "Offizielle Steuerparameter je Jahr. Die App zieht diese Datei beim Start und uebernimmt neue/geaenderte Jahre automatisch (nur fuer Zeilen, die der Nutzer nicht selbst angepasst hat). Zum Aktualisieren: Werte anpassen UND die jeweilige 'version' hochzaehlen. Werte vom Owner gegen BMF/Rechengroessen pruefen.",
   "years": {
     "2024": {
       "year": 2024,
       "gfb": 11784,
       "kvRate": 0.163,
+      "kvBaseRate": 0.146,
+      "kvZusatzRate": 0.017,
       "pvRate": 0.04,
       "rvRate": 0.186,
       "bbgKV": 5175,
@@ -26,6 +28,8 @@
       "year": 2025,
       "gfb": 12096,
       "kvRate": 0.171,
+      "kvBaseRate": 0.146,
+      "kvZusatzRate": 0.025,
       "pvRate": 0.042,
       "rvRate": 0.186,
       "bbgKV": 5512.5,
@@ -45,6 +49,8 @@
       "year": 2026,
       "gfb": 12348,
       "kvRate": 0.175,
+      "kvBaseRate": 0.146,
+      "kvZusatzRate": 0.029,
       "pvRate": 0.042,
       "rvRate": 0.186,
       "bbgKV": 5812.5,
