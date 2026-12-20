@@ -1,7 +1,7 @@
 {
   "schema": "finavero-rechtsparameter",
   "schemaVersion": 1,
-  "stand": "2026-11-21",
+  "stand": "2026-12-20",
   "altformat": {
     "taxDefaults": {
       "hinweis": "Offizielle Steuerparameter je Jahr. Die App zieht diese Datei beim Start und uebernimmt neue/geaenderte Jahre automatisch (nur fuer Zeilen, die der Nutzer nicht selbst angepasst hat). Zum Aktualisieren: Werte anpassen UND die jeweilige 'version' hochzaehlen. Werte vom Owner gegen BMF/Rechengroessen pruefen.",
@@ -482,8 +482,8 @@
           "ab": "2027-01-01",
           "wert": 0.045,
           "status": "entwurf",
-          "quelle": "PV-Satz 3,6 % + Kinderlosenzuschlag 0,9 = 4,5 %; Pflegeneuordnungsgesetz, Regierungsentwurf BT-Drs. 21/8869, Bundestag noch nicht beschlossen (Anhörung 25.11.2026)",
-          "geprueft": "2026-11-21"
+          "quelle": "PV-Satz 3,6 % + Kinderlosenzuschlag 0,9 = 4,5 %; Pflegeneuordnungsgesetz: Regierungsentwurf BT-Drs. 21/8869, Bundestag 11.12.2026 beschlossen, Bundesrat hat es am 18.12.2026 passieren lassen (BR-Drs. 727/26), Verkündung im BGBl. offen (Stand 20.12.2026)",
+          "geprueft": "2026-12-20"
         }
       ]
     },
@@ -502,8 +502,8 @@
           "ab": "2027-01-01",
           "wert": 0.009,
           "status": "entwurf",
-          "quelle": "Kinderlosenzuschlag 0,9 Punkte ab 2027; Pflegeneuordnungsgesetz, Regierungsentwurf BT-Drs. 21/8869, Bundestag noch nicht beschlossen (Anhörung 25.11.2026)",
-          "geprueft": "2026-11-21"
+          "quelle": "Kinderlosenzuschlag 0,9 Punkte ab 2027; Pflegeneuordnungsgesetz: Regierungsentwurf BT-Drs. 21/8869, Bundestag 11.12.2026 beschlossen, Bundesrat hat es am 18.12.2026 passieren lassen (BR-Drs. 727/26), Verkündung im BGBl. offen (Stand 20.12.2026)",
+          "geprueft": "2026-12-20"
         }
       ]
     },
@@ -573,10 +573,10 @@
         {
           "ab": "2027-01-01",
           "wert": 6375,
-          "status": "entwurf",
-          "quelle": "BBG Kranken- und Pflegeversicherung 2027, monatlich (inkl. Sonderanhebung 300 €); Sozialversicherungsrechengrößen-Verordnung 2027: Kabinett 07.10.2026, Bundesrat Zustimmung 20.11.2026 (TOP 48), Verkündung im BGBl. ausstehend",
-          "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-sozialversicherungsrechengroessen-2027.html",
-          "geprueft": "2026-11-21"
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Krankenversicherung 2027, monatlich (§ 3 Sozialversicherungsrechengrößen-Verordnung 2027 vom 18.12.2026, BGBl. 2026 I Nr. 387). Eigene Grenze der Krankenversicherung nach § 223 Abs. 4 SGB V, für 2027 gesondert auf 76.500 € im Jahr festgesetzt (eingefügt durch Gesetz vom 14.12.2026, BGBl. 2026 I Nr. 383), ab 2028 von dort fortgeschrieben; gilt nicht für die Pflegeversicherung.",
+          "url": "https://www.recht.bund.de/bgbl/1/2026/387/VO",
+          "geprueft": "2026-12-20"
         }
       ]
     },
@@ -603,6 +603,14 @@
           "status": "amtlich",
           "quelle": "Beitragsbemessungsgrenze Pflegeversicherung 2026, monatlich, bisher gleich der Grenze der Krankenversicherung (Sozialversicherungsrechengrößen-Verordnung 2026) (Rechengrößen/Bekanntmachung, im Code amtlich verifiziert 12.08.2026)",
           "geprueft": "2026-08-12"
+        },
+        {
+          "ab": "2027-01-01",
+          "wert": 6075,
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze Pflegeversicherung 2027, monatlich: 1/360 der Jahresarbeitsentgeltgrenze nach § 6 Abs. 7 SGB V je Kalendertag (§ 55 Abs. 2 SGB XI), das sind 72.900 € im Jahr (§ 2 Abs. 2 Sozialversicherungsrechengrößen-Verordnung 2027 vom 18.12.2026, BGBl. 2026 I Nr. 387). Die gesondert festgesetzte Grenze der Krankenversicherung nach § 223 Abs. 4 SGB V (76.500 € im Jahr) gilt nicht für die Pflegeversicherung. Das Pflegeneuordnungsgesetz (Grenze 6.375 €) ist noch nicht verkündet.",
+          "url": "https://www.recht.bund.de/bgbl/1/2026/387/VO",
+          "geprueft": "2026-12-20"
         }
       ]
     },
@@ -633,10 +641,10 @@
         {
           "ab": "2027-01-01",
           "wert": 8850,
-          "status": "entwurf",
-          "quelle": "BBG Rentenversicherung 2027, monatlich; Sozialversicherungsrechengrößen-Verordnung 2027: Kabinett 07.10.2026, Bundesrat Zustimmung 20.11.2026 (TOP 48), Verkündung im BGBl. ausstehend",
-          "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-sozialversicherungsrechengroessen-2027.html",
-          "geprueft": "2026-11-21"
+          "status": "amtlich",
+          "quelle": "Beitragsbemessungsgrenze allgemeine Rentenversicherung 2027, monatlich (§ 5 Abs. 1 Nr. 1 Sozialversicherungsrechengrößen-Verordnung 2027 vom 18.12.2026, BGBl. 2026 I Nr. 387)",
+          "url": "https://www.recht.bund.de/bgbl/1/2026/387/VO",
+          "geprueft": "2026-12-20"
         }
       ]
     },
@@ -667,10 +675,10 @@
         {
           "ab": "2027-01-01",
           "wert": 1376.67,
-          "status": "entwurf",
-          "quelle": "Ein Drittel der Bezugsgröße 2027 von 4.130 € (§ 240 Abs. 4 SGB V); Sozialversicherungsrechengrößen-Verordnung 2027: Kabinett 07.10.2026, Bundesrat Zustimmung 20.11.2026 (TOP 48), Verkündung im BGBl. ausstehend",
-          "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-sozialversicherungsrechengroessen-2027.html",
-          "geprueft": "2026-11-21"
+          "status": "amtlich",
+          "quelle": "Mindestbemessungsgrundlage GKV 2027, ein Drittel der Bezugsgröße 4.130 € (§ 240 Abs. 4 SGB V; § 1 Sozialversicherungsrechengrößen-Verordnung 2027 vom 18.12.2026, BGBl. 2026 I Nr. 387)",
+          "url": "https://www.recht.bund.de/bgbl/1/2026/387/VO",
+          "geprueft": "2026-12-20"
         }
       ]
     },
