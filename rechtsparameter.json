@@ -1,7 +1,7 @@
 {
   "schema": "finavero-rechtsparameter",
   "schemaVersion": 1,
-  "stand": "2026-12-20",
+  "stand": "2026-12-28",
   "altformat": {
     "taxDefaults": {
       "hinweis": "Offizielle Steuerparameter je Jahr. Die App zieht diese Datei beim Start und uebernimmt neue/geaenderte Jahre automatisch (nur fuer Zeilen, die der Nutzer nicht selbst angepasst hat). Zum Aktualisieren: Werte anpassen UND die jeweilige 'version' hochzaehlen. Werte vom Owner gegen BMF/Rechengroessen pruefen.",
@@ -483,7 +483,14 @@
           "wert": 0.045,
           "status": "entwurf",
           "quelle": "PV-Satz 3,6 % + Kinderlosenzuschlag 0,9 = 4,5 %; Pflegeneuordnungsgesetz: Regierungsentwurf BT-Drs. 21/8869, Bundestag 11.12.2026 beschlossen, Bundesrat hat es am 18.12.2026 passieren lassen (BR-Drs. 727/26), Verkündung im BGBl. offen (Stand 20.12.2026)",
-          "geprueft": "2026-12-20"
+          "geprueft": "2026-12-20",
+          "beschlossen": {
+            "wert": 0.045,
+            "am": "2026-12-18",
+            "quelle": "§ 55 Abs. 1 und 3 SGB XI: Satz für Kinderlose ab 01.01.2027 4,5 % = Beitragssatz 3,6 % plus Kinderlosenzuschlag 0,9 Punkte (Pflegeneuordnungsgesetz, Gesetzesbeschluss BR-Drs. 727/26, Art. 1 Nr. 47 Buchst. a und c, Art. 15 Abs. 1); Bundesrat 18.12.2026 ohne Vermittlungsausschuss, noch nicht im BGBl. (Stand 28.12.2026, bis Nr. 431)",
+            "url": "https://dserver.bundestag.de/brd/2026/0727-26.pdf",
+            "geprueft": "2026-12-28"
+          }
         }
       ]
     },
@@ -503,7 +510,14 @@
           "wert": 0.009,
           "status": "entwurf",
           "quelle": "Kinderlosenzuschlag 0,9 Punkte ab 2027; Pflegeneuordnungsgesetz: Regierungsentwurf BT-Drs. 21/8869, Bundestag 11.12.2026 beschlossen, Bundesrat hat es am 18.12.2026 passieren lassen (BR-Drs. 727/26), Verkündung im BGBl. offen (Stand 20.12.2026)",
-          "geprueft": "2026-12-20"
+          "geprueft": "2026-12-20",
+          "beschlossen": {
+            "wert": 0.009,
+            "am": "2026-12-18",
+            "quelle": "§ 55 Abs. 3 SGB XI: Kinderlosenzuschlag 0,9 statt 0,6 Punkte ab 01.01.2027 (Pflegeneuordnungsgesetz, Gesetzesbeschluss BR-Drs. 727/26, Art. 1 Nr. 47 Buchst. c, Art. 15 Abs. 1); Bundesrat 18.12.2026 ohne Vermittlungsausschuss, noch nicht im BGBl. (Stand 28.12.2026, bis Nr. 431)",
+            "url": "https://dserver.bundestag.de/brd/2026/0727-26.pdf",
+            "geprueft": "2026-12-28"
+          }
         }
       ]
     },
@@ -608,9 +622,16 @@
           "ab": "2027-01-01",
           "wert": 6075,
           "status": "amtlich",
-          "quelle": "Beitragsbemessungsgrenze Pflegeversicherung 2027, monatlich: 1/360 der Jahresarbeitsentgeltgrenze nach § 6 Abs. 7 SGB V je Kalendertag (§ 55 Abs. 2 SGB XI), das sind 72.900 € im Jahr (§ 2 Abs. 2 Sozialversicherungsrechengrößen-Verordnung 2027 vom 18.12.2026, BGBl. 2026 I Nr. 387). Die gesondert festgesetzte Grenze der Krankenversicherung nach § 223 Abs. 4 SGB V (76.500 € im Jahr) gilt nicht für die Pflegeversicherung. Das Pflegeneuordnungsgesetz (Grenze 6.375 €) ist noch nicht verkündet.",
+          "quelle": "Beitragsbemessungsgrenze Pflegeversicherung 2027, monatlich: 1/360 der Jahresarbeitsentgeltgrenze nach § 6 Abs. 7 SGB V je Kalendertag (§ 55 Abs. 2 SGB XI), das sind 72.900 € im Jahr (§ 2 Abs. 2 Sozialversicherungsrechengrößen-Verordnung 2027 vom 18.12.2026, BGBl. 2026 I Nr. 387). Die gesondert festgesetzte Grenze der Krankenversicherung nach § 223 Abs. 4 SGB V (76.500 € im Jahr) gilt nicht für die Pflegeversicherung. Die Grenze nach dem Pflegeneuordnungsgesetz (6.375 €) steht unter „beschlossen“.",
           "url": "https://www.recht.bund.de/bgbl/1/2026/387/VO",
-          "geprueft": "2026-12-20"
+          "geprueft": "2026-12-20",
+          "beschlossen": {
+            "wert": 6375,
+            "am": "2026-12-18",
+            "quelle": "§ 55 Abs. 2 SGB XI: Grenze ab 01.01.2027 nach § 223 Abs. 4 SGB V statt § 6 Abs. 7 SGB V, das sind 6.375 € statt 6.075 € im Monat (Pflegeneuordnungsgesetz, Gesetzesbeschluss BR-Drs. 727/26, Art. 1 Nr. 47 Buchst. b, Art. 15 Abs. 1); Bundesrat 18.12.2026 ohne Vermittlungsausschuss, noch nicht im BGBl. (Stand 28.12.2026, bis Nr. 431)",
+            "url": "https://dserver.bundestag.de/brd/2026/0727-26.pdf",
+            "geprueft": "2026-12-28"
+          }
         }
       ]
     },
