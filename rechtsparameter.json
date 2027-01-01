@@ -1,7 +1,7 @@
 {
   "schema": "finavero-rechtsparameter",
   "schemaVersion": 1,
-  "stand": "2026-12-28",
+  "stand": "2026-12-30",
   "altformat": {
     "taxDefaults": {
       "hinweis": "Offizielle Steuerparameter je Jahr. Die App zieht diese Datei beim Start und uebernimmt neue/geaenderte Jahre automatisch (nur fuer Zeilen, die der Nutzer nicht selbst angepasst hat). Zum Aktualisieren: Werte anpassen UND die jeweilige 'version' hochzaehlen. Werte vom Owner gegen BMF/Rechengroessen pruefen.",
@@ -751,6 +751,26 @@
           "status": "amtlich",
           "quelle": "Vorgabewert der App für den kommunalen Hebesatz (kein Gesetzeswert; bis 400 % wird die Gewerbesteuer über § 35 EStG vollständig angerechnet) Aus dem Code übernommen (R2), nicht neu recherchiert.",
           "geprueft": "2026-11-14"
+        }
+      ]
+    },
+    "gewst.mindest_hebesatz": {
+      "einheit": "prozent",
+      "werte": [
+        {
+          "ab": "2024-01-01",
+          "wert": 200,
+          "status": "amtlich",
+          "quelle": "§ 16 Abs. 4 Satz 2 GewStG in der bis zum Erhebungszeitraum 2026 anzuwendenden Fassung",
+          "geprueft": "2026-12-30"
+        },
+        {
+          "ab": "2027-01-01",
+          "wert": 280,
+          "status": "amtlich",
+          "quelle": "§ 16 Abs. 4 Satz 2 GewStG, erstmals für den Erhebungszeitraum 2027 (§ 36 Abs. 5b GewStG), Gesetz vom 29.06.2026, BGBl. 2026 I Nr. 197. Wortlaut über dejure.org gelesen, Anwendungsregel über Fachseiten.",
+          "url": "https://www.gesetze-im-internet.de/gewstg/__16.html",
+          "geprueft": "2026-12-30"
         }
       ]
     },
