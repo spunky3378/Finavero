@@ -1,6 +1,6 @@
 {
   "schema": "finavero-tax-defaults",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-01",
   "_hinweis": "Offizielle Steuerparameter je Jahr. Die App zieht diese Datei beim Start und uebernimmt neue/geaenderte Jahre automatisch (nur fuer Zeilen, die der Nutzer nicht selbst angepasst hat). Zum Aktualisieren: Werte anpassen UND die jeweilige 'version' hochzaehlen. Werte vom Owner gegen BMF/Rechengroessen pruefen.",
   "years": {
     "2024": {
